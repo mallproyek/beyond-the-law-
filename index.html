@@ -1,0 +1,23 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>Beyond The Law</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0a09;color:#e8dcc0;font-family:Georgia,serif;touch-action:none;user-select:none}
+canvas{display:block;width:100%;height:100%}
+.full{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#0b0a09cc}
+[hidden]{display:none!important}
+h1{margin:0;letter-spacing:.2em;color:#c9a45c}
+button{font:inherit;color:#e8dcc0;background:#171411;border:1px solid #8a6a3a;padding:10px 28px;min-width:200px}
+#loc,#fps{position:fixed;top:max(8px,env(safe-area-inset-top));font-size:12px}
+#loc{left:16px}#fps{right:16px}
+#stick{position:fixed;width:110px;height:110px;margin:-55px;border:2px solid #c9a45c88;border-radius:50%;pointer-events:none}
+#knob{position:absolute;left:35px;top:35px;width:40px;height:40px;border-radius:50%;background:#c9a45c99}
+#rotate{display:none;z-index:9;background:#0b0a09}
+@media(orientation:portrait){#rotate{display:flex}}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="loc" hidden>Gedung Pengadilan · Ruang Sidang</div><div id="fps"></div>
+<div id="stick" hidden><div id="knob"></div></div>
+<div id="menu" class="full"><h1>BEYOND THE LAW</h1><i>The Truth Is Never What It Seems.</i>
+<button id="play">Mulai</button><button id="quality"></button></div>
+<div id="rotate" class="full">Putar HP ke posisi mendatar</div>
+<script type="module" src="/src/main.js"></script></body></html>
