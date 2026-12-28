@@ -1,0 +1,4 @@
+{"name":"beyond-the-law","version":"0.1.0","private":true,"type":"module",
+"scripts":{"dev":"vite --host","build":"vite build"},
+"dependencies":{"three":"0.170.0","postprocessing":"6.39.6","@capacitor/core":"7.6.11","@capacitor/android":"7.6.11"},
+"devDependencies":{"vite":"6.3.5","@capacitor/cli":"7.6.11"}}
