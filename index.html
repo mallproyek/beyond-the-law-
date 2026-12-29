@@ -11,6 +11,10 @@ button{font:inherit;color:#e8dcc0;background:#171411;border:1px solid #8a6a3a;pa
 #loc{left:16px}#fps{right:16px}
 #stick{position:fixed;width:110px;height:110px;margin:-55px;border:2px solid #c9a45c88;border-radius:50%;pointer-events:none}
 #knob{position:absolute;left:35px;top:35px;width:40px;height:40px;border-radius:50%;background:#c9a45c99}
+#bar{position:fixed;top:30px;left:16px;display:flex;gap:8px}#bar button,#act{min-width:0;padding:8px 14px}
+#act{position:fixed;right:24px;bottom:24px}
+#panel{justify-content:safe center;overflow:auto;padding:12px;touch-action:pan-y;white-space:pre-line;text-align:center}
+#opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 #rotate{display:none;z-index:9;background:#0b0a09}
 @media(orientation:portrait){#rotate{display:flex}}
 </style></head><body>
@@ -18,6 +22,9 @@ button{font:inherit;color:#e8dcc0;background:#171411;border:1px solid #8a6a3a;pa
 <div id="loc" hidden>Gedung Pengadilan · Ruang Sidang</div><div id="fps"></div>
 <div id="stick" hidden><div id="knob"></div></div>
 <div id="menu" class="full"><h1>BEYOND THE LAW</h1><i>The Truth Is Never What It Seems.</i>
-<button id="play">Mulai</button><button id="quality"></button></div>
+<button id="cont" hidden disabled>Lanjutkan</button><div id="load">Memuat karakter…</div><button id="play" disabled>Kasus Baru</button><button id="quality"></button></div>
+<div id="bar" hidden><button id="travel">Pindah lokasi</button><button id="board">Papan Bukti</button></div>
+<button id="act" hidden></button>
+<div id="panel" class="full" hidden><h3 id="title"></h3><div id="text"></div><div id="opts"></div></div>
 <div id="rotate" class="full">Putar HP ke posisi mendatar</div>
 <script type="module" src="/src/main.js"></script></body></html>
