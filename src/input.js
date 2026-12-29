@@ -31,5 +31,6 @@ export function createInput(el, stick, knob) {
     const x = s.x + keys.has('KeyD') - keys.has('KeyA'), y = s.y + keys.has('KeyS') - keys.has('KeyW')
     const l = Math.max(1, Math.hypot(x, y)); return [x / l, y / l]
   }
+  s.run = () => keys.has('ShiftLeft') || Math.hypot(s.x, s.y) > .98
   return s
 }
